@@ -17,6 +17,7 @@ Run these from the main project folder, in this order:
     python src/eda.py
     python -m src.segments
     python -m src.train
+    python -m src.train_text
 
 ## Repository layout
 - data/raw: files made by the generator, never edited

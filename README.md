@@ -15,6 +15,8 @@ Run these from the main project folder, in this order:
     python src/data.py
     python src/features.py
     python src/eda.py
+    python -m src.segments
+    python -m src.train
 
 ## Repository layout
 - data/raw: files made by the generator, never edited
